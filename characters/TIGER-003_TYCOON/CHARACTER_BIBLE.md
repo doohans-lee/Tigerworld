@@ -18,8 +18,8 @@
 
 ## 파일럿 경량 디자인 시트 (6종)
 - [x] `TIGER-003_FRONT_v1` 정면 전신 (따뜻한 3D 교체 완료)
-- [ ] `TIGER-003_THREEQUARTER_v1` 45도 전신
-- [ ] `TIGER-003_CLOSEUP_v1` 얼굴 클로즈업
-- [ ] `TIGER-003_NEUTRAL_v1` 무표정 기본
-- [ ] `TIGER-003_SMILE_v1` 자신만만한 미소
-- [ ] `TIGER-003_ANGRY_v1` 차갑게 분노한 표정
+- [x] `TIGER-003_THREEQUARTER_v1` 45도 전신
+- [x] `TIGER-003_CLOSEUP_v1` 얼굴 클로즈업
+- [x] `TIGER-003_NEUTRAL_v1` 무표정 기본
+- [x] `TIGER-003_SMILE_v1` 자신만만한 미소
+- [x] `TIGER-003_ANGRY_v1` 차갑게 분노한 표정
