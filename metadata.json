@@ -1,0 +1,6 @@
+{
+  "name": "호랑이 모션",
+  "description": "관절 기반 호랑이 동작과 수묵·민화 배경을 조합해 장면을 연출하고 영상·스프라이트로 내보내는 호랑이 애니메이션 제작 스튜디오.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
