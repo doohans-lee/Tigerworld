@@ -2,9 +2,10 @@
 
 > 호랑이를 중심으로 한 가상의 동물 세계에서 현실의 인물과 이슈를 창작 캐릭터 및 이야기로 재해석하는 시리즈형 애니메이션 프로젝트
 
-- **문서 버전**: v0.1 (초안 검토 완료)
-- **프로젝트 상태**: 초기 기획 (STEP 1 착수 결정 대기)
-- **세계관 가칭**: `TIGER KINGDOM`
+- **문서 버전**: v0.6 (핵심 5인·아들 따뜻한 3D 이미지 교체 완료 · 엄마/아빠 3D 영상 · 딸 1건 대기)
+- **프로젝트 상태**: STEP 4(따뜻한 3D 화풍 `12.3 B` 확정 · 딸 기준 이미지 및 표정 시트 확장) 진행 중
+- **세계관**: `TIGER KINGDOM`
+- **변경 이력**: [`CHANGELOG.md`](CHANGELOG.md)
 - **원본 기획서**: [`public/assets/aistudio/TIGER_WORLD_PROJECT_PLAN_cf6a2d29.md`](public/assets/aistudio/TIGER_WORLD_PROJECT_PLAN_cf6a2d29.md)
 
 ## 저장소 구조
@@ -12,36 +13,46 @@
 ```text
 .
 ├── README.md
+├── CHANGELOG.md
 ├── docs/
-│   ├── 01_PROJECT_OVERVIEW.md     # 프로젝트 개요, 목표, MVP, 착수 결정 사항
-│   ├── 02_WORLD_SETTING.md        # 세계관 설정, 주요 장소 6곳, 운영 원칙
-│   ├── 03_CHARACTER_BIBLE.md      # 초기 후보 7종, 종족 확장, 바이블 템플릿, 모티브 원칙
-│   ├── 04_STORY_PLAN.md           # 이중 스토리 구조, 시즌 1 구성안, 에피소드 템플릿
-│   ├── 05_ANIMATION_GUIDE.md      # 비주얼 표준화, AI 제작 파이프라인, 3D 확장 기준
-│   ├── 06_CONTENT_OPERATION.md    # 콘텐츠 유형, 운영 주기, KPI, 로드맵, 리스크
-│   └── REVIEW_NOTES_v0.1.md       # 초안 v0.1 검토 의견 및 보완 권고안
+│   ├── 01_PROJECT_OVERVIEW.md     # 확정 결정, 타깃, MVP 범위
+│   ├── 02_WORLD_SETTING.md        # 세계관 규칙 및 MVP 배경 3종
+│   ├── 03_CHARACTER_BIBLE.md      # 핵심 5인 + 소시민 가족 4인 인덱스
+│   ├── 04_STORY_PLAN.md           # 이중 스토리 및 시즌 1 8화 구성
+│   ├── 05_ANIMATION_GUIDE.md      # 파일럿 6종 시트 및 AI 파이프라인
+│   ├── 06_CONTENT_OPERATION.md    # 격주 1편 초기 주기, KPI, 로드맵
+│   └── REVIEW_NOTES_v0.1.md       # 초안 검토 노트
 ├── characters/
-│   └── README.md                  # 캐릭터 폴더 및 파일명 규칙
+│   ├── README.md
+│   ├── TIGER-001_EMPEROR/CHARACTER_BIBLE.md
+│   ├── TIGER-002_POLITICIAN/CHARACTER_BIBLE.md
+│   ├── TIGER-003_TYCOON/CHARACTER_BIBLE.md
+│   ├── TIGER-004_REPORTER/CHARACTER_BIBLE.md
+│   ├── TIGER-005_CITIZEN/CHARACTER_BIBLE.md
+│   ├── TIGER-008_CITIZEN_DAD/CHARACTER_BIBLE.md
+│   ├── TIGER-009_CITIZEN_MOM/CHARACTER_BIBLE.md
+│   ├── TIGER-010_CITIZEN_SON/CHARACTER_BIBLE.md
+│   └── TIGER-011_CITIZEN_DAUGHTER/CHARACTER_BIBLE.md
 ├── episodes/
-│   └── README.md                  # 에피소드 폴더 및 관리 규칙
+│   ├── README.md
+│   └── season-01/S01E01_PILOT.md
 └── production/
-    ├── templates/
-    │   ├── CHARACTER_BIBLE_TEMPLATE.md
-    │   └── EPISODE_TEMPLATE.md
-    └── qa-checklists/
-        └── PRE_PUBLISH_CHECKLIST.md
+    ├── prompts/SHEET_STYLE_GUIDE_v1.md
+    ├── templates/CHARACTER_BIBLE_TEMPLATE.md
+    ├── templates/EPISODE_TEMPLATE.md
+    └── qa-checklists/PRE_PUBLISH_CHECKLIST.md
 ```
 
-## 착수 시 우선 결정 사항 (요약)
+## 착수 결정 요약
 
-상세 항목은 [`docs/01_PROJECT_OVERVIEW.md`](docs/01_PROJECT_OVERVIEW.md)에서 체크하세요.
+- **12.1 애니메이션 성격**: `D` (풍자 + 코미디 + 판타지 이슈 반영 혼합)
+- **12.2 캐릭터 표현 방식**: `B` (호랑이 중심 다양한 동물 활용)
+- **12.3 그래픽 스타일**: `B` (귀엽고 아기자기한 3D 캐릭터 · 따뜻한 3D 통일)
+- **12.4 콘텐츠 길이**: `A` (30초~1분 쇼츠 중심)
+- **12.5 실제 인물 반영 수준**: `B` (특징 참고, 가상 캐릭터로 재창작)
 
-- [ ] 12.1 애니메이션 성격 (A/B/C/D)
-- [ ] 12.2 캐릭터 표현 방식 (A/B/C)
-- [ ] 12.3 그래픽 스타일 (A/B/C/D)
-- [ ] 12.4 콘텐츠 길이 (A/B/C/D)
-- [ ] 12.5 실제 인물 반영 수준 (A/B/C)
+## 다음 실행 단계
 
-## 자산(대용량 파일) 운영 메모
-
-- 고해상도 이미지, 영상(`.mp4`, `.mov`), 오디오(`.wav`) 등 대용량 에셋은 Git 본 저장소 대신 Git LFS 또는 외부 클라우드 스토리지에 보관하고, 이 저장소에는 문서·프롬프트·검수 체크리스트·메타데이터 중심으로 관리하는 것을 권장합니다.
+1. 이미지·영상·음성·음악 AI 도구 확정 및 `production/qa-checklists/PRE_PUBLISH_CHECKLIST.md`에 상업 이용 확인일 기록
+2. `production/prompts/SHEET_STYLE_GUIDE_v1.md` 기준으로 핵심 5인 및 소시민 가족 4인 시트 제작
+3. `episodes/season-01/S01E01_PILOT.md` 기반 약 60초 파일럿 영상 제작 및 피드백

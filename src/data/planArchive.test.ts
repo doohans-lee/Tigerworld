@@ -1,11 +1,33 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { KICKOFF_DECISIONS, REPO_DOCS, REVIEW_FINDINGS, buildDecisionSummaryMarkdown } from './planArchive';
+import {
+  CORE_CHARACTERS,
+  DEFAULT_DECISIONS,
+  KICKOFF_DECISIONS,
+  MVP_LOCATIONS,
+  PILOT_CUTS,
+  REPO_DOCS,
+  ROADMAP_STEPS,
+  buildDecisionSummaryMarkdown,
+} from './planArchive';
 
-test('kickoff decisions and repo catalog are populated', () => {
+test('v0.6 deliverables are completely populated', () => {
   assert.equal(KICKOFF_DECISIONS.length, 5);
-  assert.equal(REVIEW_FINDINGS.length, 5);
-  assert.equal(REPO_DOCS.length, 13);
+  assert.equal(Object.keys(DEFAULT_DECISIONS).length, 5);
+  assert.equal(DEFAULT_DECISIONS.style, 'B');
+  assert.equal(MVP_LOCATIONS.length, 3);
+  assert.equal(CORE_CHARACTERS.length, 9);
+  const coreFive = CORE_CHARACTERS.filter((c) => c.group === '핵심 5인');
+  assert.equal(coreFive.length, 5);
+  assert.equal(coreFive.every((c) => Boolean(c.image && c.image.includes('_3d_'))), true);
+  const familyFour = CORE_CHARACTERS.filter((c) => c.group === '소시민 가족');
+  assert.equal(familyFour.length, 4);
+  assert.equal(familyFour.filter((c) => Boolean(c.video)).length, 2);
+  const son = familyFour.find((c) => c.id === 'TIGER-010');
+  assert.equal(Boolean(son?.image && son.image.includes('_3d_')), true);
+  assert.equal(PILOT_CUTS.length, 7);
+  assert.equal(ROADMAP_STEPS.length, 6);
+  assert.equal(REPO_DOCS.length, 25);
 });
 
 test('buildDecisionSummaryMarkdown marks selected options accurately', () => {
