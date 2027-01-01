@@ -1,1 +1,4 @@
 characters/**/*.png filter=lfs diff=lfs merge=lfs -text
+episodes/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+episodes/**/*.png filter=lfs diff=lfs merge=lfs -text
+episodes/**/*.wav filter=lfs diff=lfs merge=lfs -text
