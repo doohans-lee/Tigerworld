@@ -150,7 +150,7 @@ export default function App() {
       <main id="top" className="flex-1 max-w-6xl w-full mx-auto px-6 py-10">
         <section className="pb-8 border-b border-[#232730]">
           <p className="text-xs text-[#9AA2B1] font-mono tabular-nums mb-3">
-            v0.6 · 2026-12-29 · 로드맵 {completedSteps}/{ROADMAP_STEPS.length} 완료 · 캐릭터 {CORE_CHARACTERS.length}인 · 문서 {REPO_DOCS.length}건 · 착수 결정 {decidedCount}/5
+            v0.7 · 2027-01-02 · 로드맵 {completedSteps}/{ROADMAP_STEPS.length} 완료 · 캐릭터 {CORE_CHARACTERS.length}인 · 문서 {REPO_DOCS.length}건 · 착수 결정 {decidedCount}/5
           </p>
           <h1 className="font-[family-name:var(--font-display)] text-3xl sm:text-4xl font-bold text-[#F6F7F9] leading-tight">
             TIGER WORLD 제작 착수 설계
@@ -512,10 +512,10 @@ export default function App() {
           <section className="py-8" aria-labelledby="pilot-heading">
             <div className="mb-6">
               <p className="font-mono text-xs text-[#9AA2B1] tabular-nums mb-1">
-                S01E01 · 약 60초 · 9:16 쇼츠 · 상태 대본
+                S01E01 · 약 40~45초 · 9:16 쇼츠 · v2 리부트 대본 확정
               </p>
               <h2 id="pilot-heading" className="text-lg font-semibold text-[#F6F7F9]">
-                호랑이 왕국의 탄생 — &quot;물가는 안 오르고 컵만 줄었다&quot;
+                호랑이 왕국의 탄생 — &quot;컵만 줄었다&quot;
               </h2>
               <p className="text-sm text-[#A9B1BF] mt-1">
                 원본 파일: <span className="font-mono text-xs">episodes/season-01/S01E01_PILOT.md</span>
@@ -565,7 +565,7 @@ export default function App() {
             <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
               <div>
                 <h2 id="decisions-heading" className="text-lg font-semibold text-[#F6F7F9]">
-                  12장 착수 결정 사항 (v0.6 따뜻한 3D 통일 반영)
+                  12장 착수 결정 사항 (v0.7 따뜻한 3D · 리뷰 반영)
                 </h2>
                 <p className="text-sm text-[#9AA2B1] mt-1 tabular-nums">
                   현재 {decidedCount} / {KICKOFF_DECISIONS.length} 항목 선택됨. 우측 상단 버튼으로 마크다운 요약본을 복사할 수 있습니다.
@@ -648,7 +648,7 @@ export default function App() {
                   <span>저장소 문서 목록 ({filteredDocs.length})</span>
                 </h2>
                 <p className="text-sm text-[#9AA2B1] mt-1">
-                  GitHub 동기화 시 반영되는 전체 v0.6 문서 구조입니다.
+                  GitHub 동기화 시 반영되는 전체 v0.7 문서 구조입니다.
                 </p>
               </div>
 
@@ -704,7 +704,7 @@ export default function App() {
       <footer className="border-t border-[#232730] py-5">
         <div className="max-w-6xl mx-auto px-6 flex flex-wrap items-center justify-between gap-2 text-xs text-[#858E9E]">
           <span>TIGER WORLD · 원본 초안 경로: public/assets/aistudio/TIGER_WORLD_PROJECT_PLAN_cf6a2d29.md</span>
-          <span>문서 버전 v0.6</span>
+          <span>문서 버전 v0.7</span>
         </div>
       </footer>
     </div>

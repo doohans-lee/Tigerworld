@@ -1,34 +1,39 @@
-# 03. 캐릭터 바이블 (v0.3)
+# 03. 캐릭터 바이블 (v0.7)
 
-- **문서 상태**: 핵심 5인 + 일반 소시민 가족 4인(총 9인) 바이블 초안 완료
+- **문서 버전**: v0.7
+- **최종 수정일**: 2027-01-02
+- **문서 상태**: 핵심 5인 입체화 + 민수·소시민 가족 4인 역할 분리 확정 (핵심 5인 6종 시트 30장 완료 · 가족 4인 기준 자료 단계별 확보 중)
 
-## 1. 초기 핵심 캐릭터 5인 (MVP 확정)
+## 1. 초기 핵심 캐릭터 5인 (MVP 확정 · v0.7 입체화 기준)
 
-| MVP | ID | 코드명 | 이름(가칭) | 역할 | 핵심 성격 | 바이블 문서 |
+| MVP | ID | 코드명 | 이름(가칭) | 역할 | 입체화 핵심 지침 (v0.7) | 시트 현황 | 바이블 문서 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [x] | TIGER-001 | EMPEROR | 태왕 | 황제 호랑이 | **무능한 왕으로 소비 금지.** 국가를 진심으로 위한다고 믿지만 잘못된 보고·체면 때문에 판단이 어긋나는 입체적 군주 | 6/6 완료 (3D 정면 + LFS 5종) | [`TIGER-001_EMPEROR`](../characters/TIGER-001_EMPEROR/CHARACTER_BIBLE.md) |
+| [x] | TIGER-002 | POLITICIAN | 설호 | 정치 호랑이 *(최우선 육성)* | **최우선 육성 핵심 캐릭터.** 단순 악역이 아닌 왕·재벌·시민 사이를 오가는 전략가이자 시즌 1 중심축 | 6/6 완료 (3D 정면 + LFS 5종) | [`TIGER-002_POLITICIAN`](../characters/TIGER-002_POLITICIAN/CHARACTER_BIBLE.md) |
+| [x] | TIGER-003 | TYCOON | 금강 | 재벌 호랑이 | **단순 탐욕 재벌 금지.** 자신만의 경영 철학과 효율·데이터 성공 논리를 가진 냉철한 자본가 | 6/6 완료 (3D 정면 + LFS 5종) | [`TIGER-003_TYCOON`](../characters/TIGER-003_TYCOON/CHARACTER_BIBLE.md) |
+| [x] | TIGER-004 | REPORTER | 바론 | 기자 호랑이 | **항상 정의로운 기자 금지.** 특종 욕심 때문에 성급히 실수하고 스스로 책임지며 성장하는 입체적 기자 | 6/6 완료 (3D 정면 + LFS 5종) | [`TIGER-004_REPORTER`](../characters/TIGER-004_REPORTER/CHARACTER_BIBLE.md) |
+| [x] | TIGER-005 | CITIZEN | 민수 | 시민 호랑이 (직장인) | **절대 바보화 금지.** 권력·자본 결정의 피해를 직격으로 맞지만 누구보다 현실을 정확히 꿰뚫어 보는 왕국 대표 직장인 | 6/6 완료 (3D 정면 + LFS 5종) | [`TIGER-005_CITIZEN`](../characters/TIGER-005_CITIZEN/CHARACTER_BIBLE.md) |
+
+## 2. 민수 vs 소시민 가족 4인 역할 분리표 (v0.7 확정)
+
+> **운영 원칙 (매회 전원 출연 금지)**: 박대호 가족 4인을 한 에피소드에 매번 전원 출연시키지 않는다. `민수(005)`는 왕국 전체의 사회·경제 이슈를 대변하고, 박대호 가족은 **에피소드 주제에 정확히 맞는 구성원 1~2명만 선별 출연**시켜 세대별 생활 감각을 보강한다.
+
+| 구분 | ID | 이름 | 담당 영역 (역할 분리) | 주요 출연 이슈 | 기준 자료 현황 | 바이블 문서 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [x] | TIGER-001 | EMPEROR | 태왕 | 황제 호랑이 | 권위적·카리스마·자존심 | [`TIGER-001_EMPEROR`](../characters/TIGER-001_EMPEROR/CHARACTER_BIBLE.md) |
-| [x] | TIGER-002 | POLITICIAN | 설호 | 정치 호랑이 | 능변·계산적·협상가 | [`TIGER-002_POLITICIAN`](../characters/TIGER-002_POLITICIAN/CHARACTER_BIBLE.md) |
-| [x] | TIGER-003 | TYCOON | 금강 | 재벌 호랑이 | 승부사·성과 집착·냉정 | [`TIGER-003_TYCOON`](../characters/TIGER-003_TYCOON/CHARACTER_BIBLE.md) |
-| [x] | TIGER-004 | REPORTER | 바론 | 기자 호랑이 | 집요함·호기심·속보 본능 | [`TIGER-004_REPORTER`](../characters/TIGER-004_REPORTER/CHARACTER_BIBLE.md) |
-| [x] | TIGER-005 | CITIZEN | 민수 | 시민 호랑이 (직장인) | 솔직함·현실적·공감 담당 | [`TIGER-005_CITIZEN`](../characters/TIGER-005_CITIZEN/CHARACTER_BIBLE.md) |
+| **왕국 대표 시민** | TIGER-005 | 민수 | **왕국 전체 사회·경제 풍자 대표** (평범한 직장인) | 물가·슈링크플레이션, 정책 발표 괴리, 월급·출근길 체감, 시즌 1 메인 서사 피해자 | 6종 시트 완료 (6/6) | [`TIGER-005_CITIZEN`](../characters/TIGER-005_CITIZEN/CHARACTER_BIBLE.md) |
+| **가족 · 아빠** | TIGER-008 | 박대호 (51세 · X세대) | **중년 가장** (직장·노후·대출) | 정년·연금, 대출 금리, 직장 세대 차, 건강·자기관리 | 3D 기준 영상 1건 보유 (스틸·시트 대기) | [`TIGER-008_CITIZEN_DAD`](../characters/TIGER-008_CITIZEN_DAD/CHARACTER_BIBLE.md) |
+| **가족 · 엄마** | TIGER-009 | 김미영 (47세 · X/M세대) | **가계 경제 책임자 · 가장 판단 빠른 생활 전략가** (물가·소비) | 장바구니 물가, 파킹통장·금리, 교육비, 합리적 소비·생활 팩트체크 | 3D 기준 영상 1건 보유 (스틸·시트 대기) | [`TIGER-009_CITIZEN_MOM`](../characters/TIGER-009_CITIZEN_MOM/CHARACTER_BIBLE.md) |
+| **가족 · 아들** | TIGER-010 | 박지훈 (23세 · Z세대) | **청년** (취업·AI·주거) | 취업 시장, AI·디지털 도구 활용, 월세·주거비, 구독료·배달비 절약 | 3D 정면 이미지 1장 완료 (나머지 5종 대기) | [`TIGER-010_CITIZEN_SON`](../characters/TIGER-010_CITIZEN_SON/CHARACTER_BIBLE.md) |
+| **가족 · 딸** | TIGER-011 | 박서아 (16세 · 알파/Z세대) | **10대 트렌드 분석가** (학교·SNS·유행) | 학교생활, SNS·숏폼 밈, 10대 취향 소비(가심비), 또래 유행 해석 | 3D 정면 이미지 및 6종 시트 전체 대기 | [`TIGER-011_CITIZEN_DAUGHTER`](../characters/TIGER-011_CITIZEN_DAUGHTER/CHARACTER_BIBLE.md) |
 
-## 2. 일반 소시민 가족 4인 (세대별 생활 풍자 확장)
+## 3. 추가 확장 후보 (시즌 1 중반 이후 확장 예약)
 
-> 정책·물가·교육·취업·트렌드 이슈가 한 가정의 식탁 위에서 어떻게 다르게 체감되는지 보여주는 핵심 리액션 그룹입니다.
+> 아래 2인은 시즌 1 초반 5인 집중 구간을 해치지 않기 위해 **시즌 1 중반 이후 확장 예약** 슬롯으로 명확히 유지한다.
 
-| ID | 코드명 | 이름 | 나이 / 세대 | 역할 | 바이블 문서 |
-| --- | --- | --- | --- | --- | --- |
-| TIGER-008 | CITIZEN_DAD | 박대호 | 51세 · X세대 | 소시민 아빠 (만년 부장) | [`TIGER-008_CITIZEN_DAD`](../characters/TIGER-008_CITIZEN_DAD/CHARACTER_BIBLE.md) |
-| TIGER-009 | CITIZEN_MOM | 김미영 | 47세 · 후기 X~초기 M세대 | 소시민 엄마 (워킹맘·살림 전략가) | [`TIGER-009_CITIZEN_MOM`](../characters/TIGER-009_CITIZEN_MOM/CHARACTER_BIBLE.md) |
-| TIGER-010 | CITIZEN_SON | 박지훈 | 23세 · Z세대 | 소시민 아들 (대학생·취준생) | [`TIGER-010_CITIZEN_SON`](../characters/TIGER-010_CITIZEN_SON/CHARACTER_BIBLE.md) |
-| TIGER-011 | CITIZEN_DAUGHTER | 박서아 | 16세 · 알파~후기 Z세대 | 소시민 딸 (고등학생) | [`TIGER-011_CITIZEN_DAUGHTER`](../characters/TIGER-011_CITIZEN_DAUGHTER/CHARACTER_BIBLE.md) |
-
-## 3. 추가 확장 후보 (시즌 1 중반 투입)
-
-| 후보 ID | 유형 | 역할 | 투입 시점 제안 |
+| 후보 ID | 유형 | 역할 | 투입 시점 예약 |
 | --- | --- | --- | --- |
-| TIGER-006 | 투자 호랑이 | 개인 투자자 | 시즌 1 3화(황금 거래소의 비밀) |
-| TIGER-007 | 스타 호랑이 | 인기 연예인·인플루언서 | 시즌 1 4~5화(여론/대중문화 이슈) |
+| TIGER-006 | 투자 호랑이 | **금강과 대비되는 개인 투자자** (소액·정보 열위 속 시장에 뛰어드는 개미 투자자) | 시즌 1 중반 이후 (3화 황금 거래소 이상 거래 연계 검토) |
+| TIGER-007 | 스타 호랑이 | 인기 연예인·인플루언서 (여론전·대중문화 이슈 대변) | 시즌 1 중반 이후 (여론·대중문화 확장 편) |
 
 ## 4. 다양한 동물로 확장하는 방법
 
@@ -41,7 +46,7 @@
 | 원숭이 | 미디어와 엔터테인먼트 |
 | 토끼 | 일반 시민 또는 신흥 세대 |
 
-동물과 역할의 연결은 고정관념을 강화하지 않도록 유연하게 사용하며, 캐릭터 개별 성격을 우선한다.
+동물과 역할의 연결은 고정관념을 강화하지 않도록 유연하게 사용하며, 캐릭터 개별 성격과 입체성을 우선한다.
 
 ## 5. 현실 인물 모티브 활용 원칙
 
